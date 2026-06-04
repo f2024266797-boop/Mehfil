@@ -91,7 +91,7 @@ const Leadership = () => {
               className="text-primary-fixed-dim" 
               style={{ 
                 marginTop: 0, 
-                fontSize: 'clamp(28px, 4vw, 40px)', 
+                fontSize: 'clamp(20px, 5vw, 36px)', 
                 lineHeight: '1.4', 
                 fontWeight: '700',
                 textShadow: '0 4px 12px rgba(0,0,0,0.4)'

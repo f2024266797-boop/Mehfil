@@ -66,7 +66,7 @@
 .card {
   background-color: rgba(32, 32, 25, 0.6);
   backdrop-filter: blur(24px);
-  padding: 32px;
+  padding: 24px;
   border-radius: 12px;
   display: flex;
   flex-direction: column;
@@ -85,7 +85,7 @@
 .cardHighlighted {
   background-color: rgba(32, 32, 25, 0.6);
   backdrop-filter: blur(24px);
-  padding: 40px;
+  padding: 28px;
   border-radius: 12px;
   display: flex;
   flex-direction: column;
@@ -99,7 +99,11 @@
 }
 
 @media (min-width: 768px) {
+  .card {
+    padding: 32px;
+  }
   .cardHighlighted {
+    padding: 40px;
     transform: scale(1.05);
   }
   .cardHighlighted:hover {

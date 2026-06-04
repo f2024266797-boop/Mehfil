@@ -186,3 +186,12 @@ h1, h2, h3, h4, h5, h6, .nastaliq {
     padding-bottom: 0;
   }
 }
+
+@media (max-width: 480px) {
+  .btn-primary, .btn-secondary {
+    width: 100%;
+    text-align: center;
+    padding: 14px 24px;
+    font-size: 16px;
+  }
+}
