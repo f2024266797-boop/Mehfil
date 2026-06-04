@@ -51,6 +51,7 @@ function App() {
 
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <div className="app-container islamic-pattern">
         <Header />
         <Routes>
