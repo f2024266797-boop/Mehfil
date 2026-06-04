@@ -93,7 +93,7 @@
   pointer-events: none;
 }
 
-@media (max-width: 480px) {
+@media (max-width: 600px) {
   .buttonGroup {
     flex-direction: column;
     width: 100%;

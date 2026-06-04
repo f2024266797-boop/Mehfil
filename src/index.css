@@ -145,6 +145,9 @@ h1, h2, h3, h4, h5, h6, .nastaliq {
 
 /* Buttons */
 .btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   background: linear-gradient(90deg, #ebcf61, #ceb349);
   color: var(--on-primary-container);
   padding: 16px 40px;
@@ -162,6 +165,9 @@ h1, h2, h3, h4, h5, h6, .nastaliq {
 }
 
 .btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   background: rgba(20, 20, 14, 0.4);
   backdrop-filter: blur(16px);
   color: var(--primary);
@@ -187,7 +193,7 @@ h1, h2, h3, h4, h5, h6, .nastaliq {
   }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 600px) {
   .btn-primary, .btn-secondary {
     width: 100%;
     text-align: center;
