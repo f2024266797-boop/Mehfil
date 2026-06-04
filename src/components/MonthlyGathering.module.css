@@ -1,19 +1,19 @@
 .section {
-  padding-top: 64px;
-  padding-bottom: 64px;
+  padding-top: 60px;
+  padding-bottom: 48px;
 }
 
 .heroSection {
   position: relative;
-  min-height: 70vh;
+  min-height: 65vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 32px 16px;
+  padding: 24px 16px;
   overflow: hidden;
-  margin-top: -64px; /* Offset the padding from main layout if necessary */
+  margin-top: -60px; /* Offset the padding from main layout */
 }
 
 .heroGlow {
@@ -115,7 +115,13 @@
 }
 
 .timeSection {
-  margin-bottom: 128px;
+  margin-bottom: 64px;
+}
+
+@media (min-width: 768px) {
+  .timeSection {
+    margin-bottom: 128px;
+  }
 }
 
 .timeGrid {
@@ -136,13 +142,19 @@
   border-radius: 24px;
   border: 1px solid rgba(235, 207, 97, 0.2);
   box-shadow: inset 0 0 15px rgba(235, 207, 97, 0.05);
-  padding: 48px;
+  padding: 28px 20px;
   text-align: center;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.4s, box-shadow 0.4s;
+}
+
+@media (min-width: 768px) {
+  .card {
+    padding: 48px;
+  }
 }
 
 .card:hover {
@@ -154,20 +166,34 @@
 .leadershipCard {
   background: linear-gradient(135deg, rgba(235, 207, 97, 0.03) 0%, rgba(206, 179, 73, 0.08) 100%);
   border: 1px solid rgba(235, 207, 97, 0.3);
-  padding: 48px 40px;
+  padding: 28px 20px;
+}
+
+@media (min-width: 768px) {
+  .leadershipCard {
+    padding: 48px 40px;
+  }
 }
 
 .timeSlot {
   background: rgba(255, 255, 255, 0.02);
   border: 1px solid rgba(235, 207, 97, 0.08);
   border-radius: 20px;
-  padding: 24px 36px;
-  min-width: 180px;
+  padding: 20px 24px;
+  min-width: 140px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (min-width: 768px) {
+  .timeSlot {
+    padding: 24px 36px;
+    min-width: 180px;
+    gap: 12px;
+  }
 }
 
 .timeSlot:hover {
@@ -238,7 +264,13 @@
 }
 
 .highlightsSection {
-  margin-bottom: 128px;
+  margin-bottom: 64px;
+}
+
+@media (min-width: 768px) {
+  .highlightsSection {
+    margin-bottom: 128px;
+  }
 }
 
 .highlightsGrid {
@@ -262,7 +294,7 @@
   border-radius: 24px;
   border: 1px solid rgba(235, 207, 97, 0.2);
   box-shadow: inset 0 0 15px rgba(235, 207, 97, 0.05);
-  padding: 24px;
+  padding: 24px 20px;
   text-align: center;
   transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.4s, box-shadow 0.4s;
 }
@@ -284,7 +316,13 @@
 }
 
 .langarSection {
-  margin-bottom: 128px;
+  margin-bottom: 64px;
+}
+
+@media (min-width: 768px) {
+  .langarSection {
+    margin-bottom: 128px;
+  }
 }
 
 .langarContainer {
@@ -330,7 +368,7 @@
 .langarContent {
   position: relative;
   z-index: 20;
-  padding: 24px;
+  padding: 24px 20px;
   max-width: 600px;
   margin-right: auto;
 }

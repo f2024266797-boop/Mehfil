@@ -27,20 +27,20 @@ const Footer = () => {
       {/* Mobile Bottom Navigation */}
       <nav className={styles.mobileNav}>
         <Link to="/" className={location.pathname === '/' ? styles.mobileNavLinkActive : styles.mobileNavLink}>
-          <span className="material-symbols-outlined">home</span>
-          <span className="label-lg">ہوم</span>
+          <span className={`material-symbols-outlined ${styles.navIcon}`}>home</span>
+          <span className={styles.navLabel}>ہوم</span>
         </Link>
         <Link to="/schedule" className={location.pathname === '/schedule' ? styles.mobileNavLinkActive : styles.mobileNavLink}>
-          <span className="material-symbols-outlined">calendar_month</span>
-          <span className="label-lg">شیڈول</span>
+          <span className={`material-symbols-outlined ${styles.navIcon}`}>calendar_month</span>
+          <span className={styles.navLabel}>شیڈول</span>
         </Link>
         <Link to="/monthly-gathering" className={location.pathname === '/monthly-gathering' ? styles.mobileNavLinkActive : styles.mobileNavLink}>
-          <span className="material-symbols-outlined">mosque</span>
-          <span className="label-lg">ماہانہ محفل</span>
+          <span className={`material-symbols-outlined ${styles.navIcon}`}>mosque</span>
+          <span className={styles.navLabel}>محفل</span>
         </Link>
         <Link to="/contact" className={location.pathname === '/contact' ? styles.mobileNavLinkActive : styles.mobileNavLink}>
-          <span className="material-symbols-outlined">location_on</span>
-          <span className="label-lg">پتہ و رابطہ</span>
+          <span className={`material-symbols-outlined ${styles.navIcon}`}>location_on</span>
+          <span className={styles.navLabel}>پتہ</span>
         </Link>
       </nav>
     </>

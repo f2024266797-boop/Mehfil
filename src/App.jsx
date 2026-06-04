@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import Leadership from './components/Leadership';
@@ -8,6 +8,17 @@ import SchedulePage from './components/SchedulePage';
 import Contact from './components/Contact';
 import MonthlyGathering from './components/MonthlyGathering';
 import Footer from './components/Footer';
+
+// Scroll to top helper component
+const ScrollToTop = () => {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
+  return null;
+};
 
 // A component to hold the home page sections
 const Home = () => (

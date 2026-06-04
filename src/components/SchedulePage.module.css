@@ -1,6 +1,6 @@
 .section {
-  padding-top: 96px;
-  padding-bottom: 96px;
+  padding-top: 80px;
+  padding-bottom: 80px;
   min-height: calc(100vh - 64px);
 }
 
@@ -13,8 +13,16 @@
 
 .heroSection {
   text-align: center;
-  margin-bottom: 64px;
+  margin-bottom: 40px;
   position: relative;
+  padding-top: 48px;
+}
+
+@media (min-width: 768px) {
+  .heroSection {
+    margin-bottom: 64px;
+    padding-top: 0;
+  }
 }
 
 .heroIconBg {
@@ -66,7 +74,7 @@
 .card {
   background-color: rgba(32, 32, 25, 0.6);
   backdrop-filter: blur(24px);
-  padding: 24px;
+  padding: 24px 20px;
   border-radius: 12px;
   display: flex;
   flex-direction: column;
@@ -85,7 +93,7 @@
 .cardHighlighted {
   background-color: rgba(32, 32, 25, 0.6);
   backdrop-filter: blur(24px);
-  padding: 28px;
+  padding: 28px 20px;
   border-radius: 12px;
   display: flex;
   flex-direction: column;
@@ -207,15 +215,16 @@
 
 /* Note Section */
 .noteSection {
-  margin-top: 80px;
-  padding: 32px;
+  margin-top: 64px;
+  padding: 24px 20px;
   background-color: rgba(32, 32, 25, 0.6);
   backdrop-filter: blur(24px);
   border-radius: 16px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 32px;
+  text-align: center;
+  gap: 20px;
   border: 1px dashed rgba(235, 207, 97, 0.4);
   transition: all 0.4s ease;
 }
@@ -229,7 +238,11 @@
 
 @media (min-width: 768px) {
   .noteSection {
+    margin-top: 80px;
+    padding: 32px;
     flex-direction: row;
+    text-align: right;
+    gap: 32px;
   }
 }
 
@@ -239,11 +252,4 @@
 
 .noteText {
   flex-grow: 1;
-  text-align: center;
-}
-
-@media (min-width: 768px) {
-  .noteText {
-    text-align: right;
-  }
 }

@@ -1,7 +1,13 @@
 .section {
-  padding: 128px 0;
+  padding: 64px 0;
   position: relative;
   overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding: 128px 0;
+  }
 }
 
 .glowTopRight {

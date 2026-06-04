@@ -47,8 +47,8 @@
   display: flex;
   justify-content: space-around;
   align-items: center;
-  padding: 10px 8px;
-  background-color: rgba(20, 20, 14, 0.92);
+  padding: 8px 4px 10px;
+  background-color: rgba(20, 20, 14, 0.95);
   backdrop-filter: blur(24px);
   -webkit-backdrop-filter: blur(24px);
   border-top: 1px solid rgba(235, 207, 97, 0.2);
@@ -67,12 +67,14 @@
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   color: var(--on-surface-variant);
   text-decoration: none;
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
   flex: 1;
-  max-width: 90px;
-  gap: 4px;
+  min-width: 0;
+  padding: 0 2px;
+  gap: 3px;
 }
 
 .mobileNavLink:hover {
@@ -85,16 +87,20 @@
   transform: translateY(-2px);
 }
 
-.mobileNavLink span:first-child,
-.mobileNavLinkActive span:first-child {
-  font-size: 24px !important;
+.mobileNavLink .navIcon,
+.mobileNavLinkActive .navIcon {
+  font-size: 22px !important;
+  display: block;
 }
 
-.mobileNavLink span:last-child,
-.mobileNavLinkActive span:last-child {
-  font-size: 11px !important;
-  line-height: 14px !important;
+.mobileNavLink .navLabel,
+.mobileNavLinkActive .navLabel {
+  font-size: 9.5px !important;
+  line-height: 13px !important;
   font-weight: 600;
   text-align: center;
   white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
 }

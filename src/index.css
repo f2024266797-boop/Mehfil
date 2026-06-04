@@ -66,7 +66,10 @@ h1, h2, h3, h4, h5, h6, .nastaliq {
 .label-lg { font-size: 14px; line-height: 24px; font-weight: 600; letter-spacing: 0.02em; }
 
 @media (max-width: 768px) {
-  .headline-lg { font-size: 32px; line-height: 64px; }
+  .headline-lg { font-size: 28px; line-height: 56px; }
+  .headline-md { font-size: 24px; line-height: 48px; }
+  .headline-sm { font-size: 20px; line-height: 40px; }
+  .body-lg { font-size: 16px; line-height: 32px; }
 }
 
 /* Material Icons */
@@ -184,7 +187,7 @@ h1, h2, h3, h4, h5, h6, .nastaliq {
 }
 
 .app-container {
-  padding-bottom: 76px; /* Height of mobile bottom nav bar */
+  padding-bottom: 70px; /* Height of mobile bottom nav bar */
 }
 
 @media (min-width: 768px) {
