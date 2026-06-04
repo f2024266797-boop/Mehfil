@@ -5,18 +5,21 @@
       <stop offset="50%" stop-color="#ebcf61" />
       <stop offset="100%" stop-color="#ffe172" />
     </linearGradient>
-    <filter id="shadow">
-      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.5" />
-    </filter>
   </defs>
-  <!-- Dark Circle container -->
+  <!-- Dark Rounded Container with Gold Border -->
   <rect width="120" height="120" x="4" y="4" rx="30" fill="#14140e" stroke="url(#goldGrad)" stroke-width="4" />
-  <!-- Crescent Moon -->
-  <path d="M72 32 A30 30 0 1 0 72 92 A24 24 0 1 1 72 32 Z" fill="url(#goldGrad)" filter="url(#shadow)" />
-  <!-- Islamic Star (8-pointed) -->
-  <g transform="translate(74, 52) scale(0.35)" filter="url(#shadow)">
-    <path d="M64 0 L82 46 L128 64 L82 82 L64 128 L46 82 L0 64 L46 46 Z" fill="url(#goldGrad)" />
-    <path d="M64 16 L76 52 L112 64 L76 76 L64 112 L52 76 L16 64 L52 52 Z" fill="#14140e" />
-    <polygon points="64,48 68,58 78,58 70,64 73,74 64,68 55,74 58,64 50,58 60,58" fill="url(#goldGrad)" />
+  
+  <!-- Elegant Silhouette of Mosque Dome & Crescent -->
+  <g fill="url(#goldGrad)" transform="translate(12, 12)">
+    <!-- Base Platform -->
+    <path d="M12 90 H92 V94 H12 Z" />
+    <!-- Left Minaret -->
+    <path d="M22 90 V50 H24 V44 L20 30 L16 44 H18 V90 Z" />
+    <!-- Right Minaret -->
+    <path d="M82 90 V50 H84 V44 L80 30 L76 44 H78 V90 Z" />
+    <!-- Dome -->
+    <path d="M32 90 C 32 46, 72 46, 72 90 Z" />
+    <!-- Crescent Moon above Dome -->
+    <path d="M52 24 A 10 10 0 1 1 52 44 A 8 8 0 1 0 52 24 Z" transform="translate(0, -6)" />
   </g>
 </svg>

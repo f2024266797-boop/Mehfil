@@ -35,8 +35,12 @@
   margin-bottom: 32px;
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: center;
   gap: 16px;
+}
+
+.header > div {
+  text-align: center;
 }
 
 @media (min-width: 768px) {
@@ -46,6 +50,10 @@
     justify-content: space-between;
     align-items: flex-end;
     gap: 0;
+  }
+  
+  .header > div {
+    text-align: right;
   }
 }
 
