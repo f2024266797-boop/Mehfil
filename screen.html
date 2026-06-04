@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="ur">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&amp;family=Noto+Sans+Arabic:wght@400;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@100..900&amp;family=Noto+Sans+Arabic:wght@100..900&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#cec6b1",
+                        "tertiary": "#d1d0cb",
+                        "surface-container-lowest": "#0e0f09",
+                        "surface-container-high": "#2a2a23",
+                        "secondary-fixed": "#aef2bb",
+                        "surface-bright": "#3a3932",
+                        "surface-container-low": "#1c1c15",
+                        "on-primary-fixed": "#221b00",
+                        "secondary": "#93d6a0",
+                        "surface-variant": "#35352e",
+                        "tertiary-container": "#b6b5b0",
+                        "outline": "#97907d",
+                        "on-tertiary": "#30312d",
+                        "surface": "#14140e",
+                        "primary": "#ebcf61",
+                        "outline-variant": "#4c4636",
+                        "inverse-surface": "#e5e2d8",
+                        "error-container": "#93000a",
+                        "on-error": "#690005",
+                        "surface-tint": "#e1c559",
+                        "primary-container": "#ceb349",
+                        "surface-container": "#202019",
+                        "on-tertiary-fixed-variant": "#464743",
+                        "on-background": "#e5e2d8",
+                        "background": "#14140e",
+                        "tertiary-fixed": "#e4e2dd",
+                        "on-secondary-container": "#82c490",
+                        "on-primary-container": "#544500",
+                        "on-primary": "#3a3000",
+                        "on-surface": "#e5e2d8",
+                        "primary-fixed": "#ffe172",
+                        "on-secondary-fixed": "#00210c",
+                        "on-secondary": "#003919",
+                        "inverse-on-surface": "#31312a",
+                        "surface-dim": "#14140e",
+                        "on-tertiary-container": "#464743",
+                        "secondary-fixed-dim": "#93d6a0",
+                        "inverse-primary": "#705d00",
+                        "on-secondary-fixed-variant": "#0b5229",
+                        "on-error-container": "#ffdad6",
+                        "surface-container-highest": "#35352e",
+                        "primary-fixed-dim": "#e1c559",
+                        "on-primary-fixed-variant": "#544600",
+                        "tertiary-fixed-dim": "#c8c6c1",
+                        "secondary-container": "#0b5229",
+                        "on-tertiary-fixed": "#1b1c19",
+                        "error": "#ffb4ab"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "64px",
+                        "gutter": "24px",
+                        "container-max": "1200px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Noto Nastaliq Urdu"],
+                        "body-md": ["Noto Sans Arabic"],
+                        "headline-sm": ["Noto Nastaliq Urdu"],
+                        "headline-md": ["Noto Nastaliq Urdu"],
+                        "headline-lg-mobile": ["Noto Nastaliq Urdu"],
+                        "body-lg": ["Noto Sans Arabic"],
+                        "label-lg": ["Noto Sans Arabic"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["48px", { "lineHeight": "72px", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-sm": ["24px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "headline-md": ["32px", { "lineHeight": "56px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "52px", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "32px", "fontWeight": "400" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .islamic-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l2.5 10L40 12.5 30 15l-10-2.5L20 0zM0 30l10-2.5L12.5 20 15 30l-2.5 10L0 40zM30 60l-2.5-10L20 47.5 30 45l10 2.5L40 60zM60 30l-10 2.5L47.5 40 45 30l2.5-10L60 20z' fill='%23ebcf61' fill-opacity='0.05'/%3E%3C/svg%3E");
+        }
+
+        .gold-border {
+            border: 1px solid rgba(235, 207, 97, 0.3);
+            position: relative;
+        }
+
+        .gold-border::before {
+            content: '';
+            position: absolute;
+            inset: -2px;
+            border: 0.5px solid rgba(235, 207, 97, 0.1);
+            pointer-events: none;
+        }
+
+        .tapered-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #ebcf61, transparent);
+            position: relative;
+            width: 100%;
+        }
+
+        .tapered-divider::after {
+            content: '✦';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #ebcf61;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-background font-body-md islamic-pattern min-h-screen">
+    <!-- Top Navigation Bar -->
+    <header
+        class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop h-16 bg-surface/80 dark:bg-surface/80 backdrop-blur-xl border-b border-outline-variant/30 shadow-md">
+        <div class="flex items-center gap-4">
+            <button class="text-primary transition-all active:opacity-80 active:scale-95">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+            <h1
+                class="font-headline-sm text-headline-sm text-primary-fixed-dim drop-shadow-[0_2px_2px_rgba(225,197,89,0.5)]">
+                آستانہ عالیہ نیسپاک شریف لاہور
+            </h1>
+        </div>
+        <nav class="hidden md:flex items-center space-x-8 space-x-reverse">
+            <a class="text-primary font-bold transition-colors" href="#">ہوم</a>
+            <a class="text-on-surface-variant hover:text-primary transition-colors" href="#">شیڈول</a>
+            <a class="text-on-surface-variant hover:text-primary transition-colors" href="#">پتہ</a>
+            <a class="text-on-surface-variant hover:text-primary transition-colors" href="#">رابطہ</a>
+        </nav>
+        <div class="flex items-center">
+            <button class="text-primary transition-all active:opacity-80 active:scale-95">
+                <span class="material-symbols-outlined">notifications</span>
+            </button>
+        </div>
+    </header>
+    <main class="pt-16">
+        <!-- Hero Section -->
+        <section class="relative w-full h-[85vh] flex items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent z-10">
+                </div>
+                <div class="absolute inset-0 bg-black/40 z-10"></div>
+                <img alt="Grand Mosque at Night" class="w-full h-full object-cover object-center"
+                    data-alt="A cinematic, low-angle night shot of a majestic mosque with illuminated domes and tall minarets against a deep navy sky. The architecture is intricate with Islamic geometric patterns glowing in warm golden light. The atmosphere is serene and spiritual, with a faint ethereal mist around the base. The overall style is premium, reflecting high-quality architectural photography with a rich dark charcoal and gold color palette."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCt-g1f0lSxeCjpl1S_kgMMA8_mwBZgRD0iZ1Yd7QcpeVa82KJdatRXcPOCMaO_F0MB9fJpSRV-iMJlyVftICeIuH-tgythkfjvO-ytA3um1FAu_xnrPNpjGlKmL0MvI0_9DPByqt2uwydvOOCwyXc17iF1ukqKEl0leFoj-lFibIhGHrfTWR1RuJIFPK15Pq8Jla5ff-Lq4I6ClwhwzRwsoMPIqsE3EzhzPu4GEgvVAwCV_TOuSubUSw5whQzUNRoMT1nPoTi1Qju" />
+            </div>
+            <div class="relative z-20 container mx-auto px-margin-mobile md:px-margin-desktop text-center">
+                <div
+                    class="inline-block bg-primary/20 backdrop-blur-md border border-primary/30 rounded-full px-6 py-1 mb-8">
+                    <span class="text-primary font-label-lg tracking-widest">روحانی محفل</span>
+                </div>
+                <h2 class="font-headline-lg text-headline-lg md:text-[80px] text-primary drop-shadow-2xl mb-6">
+                    محفلِ ذکر و نعت
+                </h2>
+                <p class="font-headline-sm text-headline-sm text-on-surface-variant max-w-2xl mx-auto leading-relaxed">
+                    فیضانِ مرشد سے منور ایک پُرنور محفل، جہاں دلوں کو سکون اور روح کو جلا ملتی ہے۔
+                </p>
+                <div class="mt-12 flex flex-wrap justify-center gap-6">
+                    <button
+                        class="bg-gradient-to-r from-[#ebcf61] to-[#ceb349] text-on-primary-container px-10 py-4 rounded-xl font-bold text-lg shadow-lg hover:shadow-primary/20 hover:scale-105 transition-all">
+                        شرکت کریں
+                    </button>
+                    <button
+                        class="bg-surface/40 backdrop-blur-xl border border-primary/30 text-primary px-10 py-4 rounded-xl font-bold text-lg hover:bg-primary/10 transition-all">
+                        مزید معلومات
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- Zair-e-Sadarat Card -->
+        <section class="py-24 px-margin-mobile md:px-margin-desktop bg-surface-container-low/50">
+            <div class="max-w-container-max mx-auto">
+                <div class="mb-16 text-center">
+                    <div class="tapered-divider mb-8"></div>
+                    <h3 class="font-headline-md text-headline-md text-primary">زیرِ صدارت</h3>
+                </div>
+                <div
+                    class="grid md:grid-cols-2 gap-12 items-center bg-surface-container/60 backdrop-blur-2xl rounded-3xl p-8 md:p-12 gold-border shadow-2xl">
+                    <div class="relative group">
+                        <div
+                            class="absolute -inset-4 bg-primary/10 rounded-[40px] blur-2xl group-hover:bg-primary/20 transition-all duration-500">
+                        </div>
+                        <div class="relative rounded-2xl overflow-hidden aspect-[1.73] shadow-2xl">
+                            <img alt="Hazrat Amir Mudassir Ahmed Khan Niazi"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPUw_u_HxBYf9y1_NuBwycsFhMRi4N2-Nva2Nkt_Oy2gstBgI9xs9oUFRc7J3b9ZSS3E0FbZKt11K2gpmXTnIlAhM4bybK_izCrAJGLLt6O4O3S-SCfs5NyCOQsmAoXiMN4RLns3s3F8g-u34B7XoNPo-qjobgR1v_Igl6S2GZz5yUMz5GcaRP3Ocs-dp42VrXrKzKuZVdnDTyxFDeHmwkUzBDFwm0xQ7Ty23j3tQ6Y-VClBsUJvLycbGPDfTRr0VlxKlUTo4p1Gxu" />
+                        </div>
+                    </div>
+                    <div class="flex flex-col space-y-6">
+                        <h4 class="font-headline-md text-headline-md text-primary-fixed leading-tight">
+                            پیرِ طریقت رہبرِ شریعت حضرت امیر مدثر احمد خان نیازی محمدی سیفی مجددی
+                        </h4>
+                        <div class="h-0.5 w-24 bg-primary rounded-full"></div>
+                        <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                            آستانہ عالیہ نیسپاک شریف کے زیرِ سرپرستی آپ کی علمی و روحانی رہنمائی میں سالکینِ حق اپنی
+                            منازل طے کر رہے ہیں۔ آپ کی زندگی عشقِ رسولﷺ اور خدمتِ خلق کا عملی نمونہ ہے۔
+                        </p>
+                        <div class="flex gap-4 pt-4">
+                            <span
+                                class="bg-primary/10 border border-primary/20 text-primary px-4 py-2 rounded-full font-label-lg">سلسلہ
+                                سیفیہ</span>
+                            <span
+                                class="bg-primary/10 border border-primary/20 text-primary px-4 py-2 rounded-full font-label-lg">مجددی</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Weekly Program Summary -->
+        <section class="py-24 px-margin-mobile md:px-margin-desktop relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 blur-[120px] rounded-full"></div>
+            <div class="absolute bottom-0 left-0 w-64 h-64 bg-primary/5 blur-[120px] rounded-full"></div>
+            <div class="max-w-container-max mx-auto relative z-10">
+                <div class="mb-16 flex justify-between items-end">
+                    <div>
+                        <h3 class="font-headline-md text-headline-md text-primary">ہفتہ وار پروگرام</h3>
+                        <p class="text-on-surface-variant mt-2">روحانی و علمی نشستیوں کا مکمل جدول</p>
+                    </div>
+                    <a class="text-primary font-bold flex items-center gap-2 hover:underline" href="#">
+                        مکمل تفصیلات <span class="material-symbols-outlined text-sm">arrow_back</span>
+                    </a>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Wednesday -->
+                    <div
+                        class="bg-surface-container-high/40 backdrop-blur-lg p-8 rounded-2xl gold-border hover:-translate-y-2 transition-all duration-300 group">
+                        <div
+                            class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors">
+                            <span class="material-symbols-outlined text-primary text-3xl">auto_stories</span>
+                        </div>
+                        <h5 class="font-headline-sm text-headline-sm text-primary mb-2">بدھ</h5>
+                        <p class="font-body-md text-body-md text-on-surface-variant">شام 7:00 بجے - حلقہ ذکر و روحانی
+                            تربیت برائے سالکین</p>
+                        <div class="mt-6 pt-6 border-t border-outline-variant/30 flex justify-between items-center">
+                            <span class="text-label-lg text-primary/70">بمقام: آستانہ عالیہ</span>
+                            <span
+                                class="material-symbols-outlined text-primary/50 group-hover:text-primary transition-colors">schedule</span>
+                        </div>
+                    </div>
+                    <!-- Thursday -->
+                    <div
+                        class="bg-surface-container-high/60 backdrop-blur-lg p-8 rounded-2xl border-2 border-primary/40 shadow-[0_0_30px_rgba(235,207,97,0.15)] scale-105 hover:-translate-y-2 transition-all duration-300 group">
+                        <div
+                            class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mb-6 shadow-lg shadow-primary/20">
+                            <span
+                                class="material-symbols-outlined text-on-primary-container text-3xl">temple_hindu</span>
+                        </div>
+                        <h5 class="font-headline-sm text-headline-sm text-primary mb-2">جمعرات</h5>
+                        <p class="font-body-md text-body-md text-on-surface-variant">بعد نمازِ عشاء - مرکزی محفلِ ذکر و
+                            نعت و خصوصی خطاب</p>
+                        <div class="mt-6 pt-6 border-t border-outline-variant/30 flex justify-between items-center">
+                            <span class="text-label-lg text-primary">بمقام: مرکزی ہال</span>
+                            <span
+                                class="material-symbols-outlined text-primary animate-pulse">broadcast_on_personal</span>
+                        </div>
+                    </div>
+                    <!-- Sunday -->
+                    <div
+                        class="bg-surface-container-high/40 backdrop-blur-lg p-8 rounded-2xl gold-border hover:-translate-y-2 transition-all duration-300 group">
+                        <div
+                            class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors">
+                            <span class="material-symbols-outlined text-primary text-3xl">groups</span>
+                        </div>
+                        <h5 class="font-headline-sm text-headline-sm text-primary mb-2">اتوار</h5>
+                        <p class="font-body-md text-body-md text-on-surface-variant">دوپہر 12:00 بجے - فقہی و اصلاحی
+                            نشست برائے عامتہ الناس</p>
+                        <div class="mt-6 pt-6 border-t border-outline-variant/30 flex justify-between items-center">
+                            <span class="text-label-lg text-primary/70">بمقام: نیسپاک شریف</span>
+                            <span
+                                class="material-symbols-outlined text-primary/50 group-hover:text-primary transition-colors">event</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Decorative Divider -->
+        <div class="container mx-auto px-margin-desktop py-12">
+            <div class="tapered-divider"></div>
+        </div>
+    </main>
+    <!-- Footer -->
+    <footer
+        class="w-full py-12 px-margin-mobile md:px-margin-desktop flex flex-col items-center space-y-6 bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant/20">
+        <div class="text-primary-fixed font-headline-sm">آستانہ عالیہ نیسپاک شریف لاہور</div>
+        <div class="flex flex-wrap justify-center gap-8">
+            <a class="text-on-surface-variant hover:text-secondary-fixed transition-colors flex items-center gap-2"
+                href="tel:03347098763">
+                <span class="material-symbols-outlined text-sm">call</span> 03347098763
+            </a>
+            <a class="text-on-surface-variant hover:text-secondary-fixed transition-colors flex items-center gap-2"
+                href="tel:03336730625">
+                <span class="material-symbols-outlined text-sm">call</span> 03336730625
+            </a>
+        </div>
+        <p class="font-body-md text-body-md text-on-surface-variant text-center max-w-lg">
+            © آستانہ عالیہ نیسپاک شریف لاہور - تمام حقوق محفوظ ہیں
+        </p>
+        <div class="flex gap-4">
+            <button
+                class="w-10 h-10 rounded-full border border-primary/20 flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all">
+                <span class="material-symbols-outlined text-lg">share</span>
+            </button>
+            <button
+                class="w-10 h-10 rounded-full border border-primary/20 flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all">
+                <span class="material-symbols-outlined text-lg">mail</span>
+            </button>
+        </div>
+    </footer>
+    <!-- Mobile Bottom Navigation (Hidden on Desktop) -->
+    <nav
+        class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center py-2 px-4 bg-surface-container/90 dark:bg-surface-container/90 backdrop-blur-2xl border-t border-primary-container/20 rounded-t-xl shadow-[0_-4px_20px_rgba(0,0,0,0.4)]">
+        <a class="flex flex-col items-center text-primary font-bold scale-110" href="#">
+            <span class="material-symbols-outlined">home</span>
+            <span class="font-label-lg text-label-lg">ہوم</span>
+        </a>
+        <a class="flex flex-col items-center text-on-surface-variant hover:text-primary transition-transform" href="#">
+            <span class="material-symbols-outlined">calendar_month</span>
+            <span class="font-label-lg text-label-lg">شیڈول</span>
+        </a>
+        <a class="flex flex-col items-center text-on-surface-variant hover:text-primary transition-transform" href="#">
+            <span class="material-symbols-outlined">location_on</span>
+            <span class="font-label-lg text-label-lg">پتہ</span>
+        </a>
+        <a class="flex flex-col items-center text-on-surface-variant hover:text-primary transition-transform" href="#">
+            <span class="material-symbols-outlined">contact_phone</span>
+            <span class="font-label-lg text-label-lg">رابطہ</span>
+        </a>
+    </nav>
+    <script>
+        // Simple parallax and hover interaction enhancements
+        document.addEventListener('mousemove', (e) => {
+            const amount = 20;
+            const x = (e.clientX / window.innerWidth - 0.5) * amount;
+            const y = (e.clientY / window.innerHeight - 0.5) * amount;
+
+            const cards = document.querySelectorAll('.gold-border');
+            cards.forEach(card => {
+                card.style.transform = `perspective(1000px) rotateX(${-y * 0.1}deg) rotateY(${x * 0.1}deg)`;
+            });
+        });
+    </script>
+</body>
+
+</html>

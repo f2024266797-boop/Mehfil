@@ -1,0 +1,114 @@
+.headerWrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 50;
+  background-color: rgba(20, 20, 14, 0.85);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-bottom: 1px solid rgba(235, 207, 97, 0.15);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+}
+
+.header {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 var(--margin-mobile);
+}
+
+@media (min-width: 768px) {
+  .header {
+    height: 80px;
+    justify-content: space-between;
+    padding: 0 var(--margin-desktop);
+  }
+}
+
+.leftSection {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.iconButton {
+  background: transparent;
+  border: none;
+  color: var(--on-surface-variant);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.iconButton:hover {
+  background: rgba(235, 207, 97, 0.1);
+  color: var(--primary);
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  background: linear-gradient(90deg, #ffe172, #ceb349);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.nav {
+  display: none;
+  align-items: center;
+  gap: 8px;
+}
+
+@media (min-width: 768px) {
+  .nav {
+    display: flex;
+  }
+}
+
+.navLinkContainer {
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  position: relative;
+  color: var(--on-surface-variant);
+  z-index: 1;
+}
+
+.navLinkContainer:hover {
+  color: var(--primary);
+}
+
+.activeNav {
+  color: var(--primary) !important;
+}
+
+.activeIndicator {
+  position: absolute;
+  inset: 0;
+  background: rgba(235, 207, 97, 0.08);
+  border-radius: 8px;
+  border: 1px solid rgba(235, 207, 97, 0.15);
+  z-index: -1;
+}
+
+.rightSection {
+  display: flex;
+  align-items: center;
+}

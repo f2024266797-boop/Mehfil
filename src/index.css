@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Noto+Sans+Arabic:wght@400;600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+:root {
+  /* Colors */
+  --background: #14140e;
+  --on-background: #e5e2d8;
+  --surface: #14140e;
+  --surface-dim: #14140e;
+  --surface-bright: #3a3932;
+  --surface-container-lowest: #0e0f09;
+  --surface-container-low: #1c1c15;
+  --surface-container: #202019;
+  --surface-container-high: #2a2a23;
+  --surface-container-highest: #35352e;
+  --surface-variant: #35352e;
+  --on-surface: #e5e2d8;
+  --on-surface-variant: #cec6b1;
+  --primary: #ebcf61;
+  --on-primary: #3a3000;
+  --primary-container: #ceb349;
+  --on-primary-container: #544500;
+  --primary-fixed: #ffe172;
+  --primary-fixed-dim: #e1c559;
+  --secondary: #93d6a0;
+  --on-secondary: #003919;
+  --secondary-fixed: #aef2bb;
+  --secondary-fixed-dim: #93d6a0;
+  --outline: #97907d;
+  --outline-variant: #4c4636;
+  --error: #ffb4ab;
+  --on-error: #690005;
+
+  /* Spacing */
+  --margin-mobile: 16px;
+  --margin-desktop: 64px;
+  --gutter: 24px;
+  --container-max: 1200px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--on-background);
+  font-family: 'Noto Sans Arabic', sans-serif;
+  font-size: 16px;
+  line-height: 28px;
+  min-height: 100vh;
+  direction: rtl; /* RTL Support for Urdu */
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6, .nastaliq {
+  font-family: 'Noto Nastaliq Urdu', serif;
+}
+
+.headline-lg { font-size: 48px; line-height: 96px; font-weight: 700; }
+.headline-md { font-size: 32px; line-height: 64px; font-weight: 600; }
+.headline-sm { font-size: 24px; line-height: 48px; font-weight: 600; }
+.body-lg { font-size: 18px; line-height: 36px; font-weight: 400; }
+.body-md { font-size: 16px; line-height: 32px; font-weight: 400; }
+.label-lg { font-size: 14px; line-height: 24px; font-weight: 600; letter-spacing: 0.02em; }
+
+@media (max-width: 768px) {
+  .headline-lg { font-size: 32px; line-height: 64px; }
+}
+
+/* Material Icons */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Layout & Utils */
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--margin-mobile);
+}
+@media (min-width: 768px) {
+  .container { padding: 0 var(--margin-desktop); }
+}
+
+.text-primary { color: var(--primary); }
+.text-on-surface-variant { color: var(--on-surface-variant); }
+.text-primary-fixed-dim { color: var(--primary-fixed-dim); }
+.text-on-primary-container { color: var(--on-primary-container); }
+.text-center { text-align: center; }
+
+/* Custom Designs */
+.islamic-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l2.5 10L40 12.5 30 15l-10-2.5L20 0zM0 30l10-2.5L12.5 20 15 30l-2.5 10L0 40zM30 60l-2.5-10L20 47.5 30 45l10 2.5L40 60zM60 30l-10 2.5L47.5 40 45 30l2.5-10L60 20z' fill='%23ebcf61' fill-opacity='0.05'/%3E%3C/svg%3E");
+}
+
+.gold-border {
+  border: 1px solid rgba(235, 207, 97, 0.3);
+  position: relative;
+}
+.gold-border::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border: 0.5px solid rgba(235, 207, 97, 0.1);
+  pointer-events: none;
+  border-radius: inherit;
+}
+
+.tapered-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--primary), transparent);
+  position: relative;
+  width: 100%;
+}
+.tapered-divider::after {
+  content: '✦';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: var(--primary);
+  font-size: 12px;
+}
+
+/* Glassmorphism Utilities */
+.glass-surface {
+  background-color: rgba(20, 20, 14, 0.8);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+.glass-card {
+  background-color: rgba(32, 32, 25, 0.6);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+
+/* Animations */
+@keyframes pulseGlow {
+  0%, 100% { opacity: 1; text-shadow: 0 0 10px rgba(235, 207, 97, 0.8); }
+  50% { opacity: 0.6; text-shadow: 0 0 20px rgba(235, 207, 97, 0.3); }
+}
+.animate-pulse-glow { animation: pulseGlow 2s infinite; }
+
+/* Buttons */
+.btn-primary {
+  background: linear-gradient(90deg, #ebcf61, #ceb349);
+  color: var(--on-primary-container);
+  padding: 16px 40px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+.btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(235, 207, 97, 0.2);
+}
+
+.btn-secondary {
+  background: rgba(20, 20, 14, 0.4);
+  backdrop-filter: blur(16px);
+  color: var(--primary);
+  padding: 16px 40px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 18px;
+  border: 1px solid rgba(235, 207, 97, 0.3);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.btn-secondary:hover {
+  background: rgba(235, 207, 97, 0.1);
+}
+
+.app-container {
+  padding-bottom: 76px; /* Height of mobile bottom nav bar */
+}
+
+@media (min-width: 768px) {
+  .app-container {
+    padding-bottom: 0;
+  }
+}

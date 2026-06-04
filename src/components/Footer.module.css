@@ -1,0 +1,100 @@
+.footer {
+  width: 100%;
+  padding: 48px var(--margin-mobile);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  background-color: var(--surface-container-lowest);
+  border-top: 1px solid rgba(76, 70, 54, 0.2);
+}
+
+@media (min-width: 768px) {
+  .footer {
+    padding-left: var(--margin-desktop);
+    padding-right: var(--margin-desktop);
+  }
+}
+
+.contactLinks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+}
+
+.link {
+  color: var(--on-surface-variant);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.3s ease;
+}
+
+.link:hover {
+  color: var(--secondary-fixed);
+}
+
+
+
+.mobileNav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  z-index: 50;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px 8px;
+  background-color: rgba(20, 20, 14, 0.92);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-top: 1px solid rgba(235, 207, 97, 0.2);
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.5);
+}
+
+@media (min-width: 768px) {
+  .mobileNav {
+    display: none;
+  }
+}
+
+.mobileNavLink, .mobileNavLinkActive {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--on-surface-variant);
+  text-decoration: none;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  flex: 1;
+  max-width: 90px;
+  gap: 4px;
+}
+
+.mobileNavLink:hover {
+  color: var(--primary);
+}
+
+.mobileNavLinkActive {
+  color: var(--primary);
+  font-weight: 700;
+  transform: translateY(-2px);
+}
+
+.mobileNavLink span:first-child,
+.mobileNavLinkActive span:first-child {
+  font-size: 24px !important;
+}
+
+.mobileNavLink span:last-child,
+.mobileNavLinkActive span:last-child {
+  font-size: 11px !important;
+  line-height: 14px !important;
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+}
